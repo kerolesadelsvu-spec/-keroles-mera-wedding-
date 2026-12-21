@@ -1,0 +1,1 @@
+Upload index.html and couple.jpg together. The couple photo is cropped and resized for the portrait invitation layout.
